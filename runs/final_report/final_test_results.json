@@ -1,0 +1,101 @@
+{
+  "test_seeds": "1000..1199 (200 games)",
+  "elapsed_sec": 29.73,
+  "results": [
+    {
+      "name": "random",
+      "episodes": 200,
+      "mean": 0.2,
+      "std": 0.45,
+      "median": 0.0,
+      "min": 0,
+      "max": 2,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "display_label": "Random"
+    },
+    {
+      "name": "greedy_safe",
+      "episodes": 200,
+      "mean": 19.57,
+      "std": 6.74,
+      "median": 18.0,
+      "min": 6,
+      "max": 40,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "display_label": "Greedy-Safe"
+    },
+    {
+      "name": "dqn_10feat_v1",
+      "episodes": 200,
+      "mean": 26.82,
+      "std": 7.31,
+      "median": 27.0,
+      "min": 10,
+      "max": 44,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "feature_mode": "basic",
+      "checkpoint": "runs/dqn_10feat_v1/best_model.pth",
+      "display_label": "DQN Before\n(10 feat)"
+    },
+    {
+      "name": "bfs",
+      "episodes": 200,
+      "mean": 38.88,
+      "std": 10.93,
+      "median": 40.0,
+      "min": 8,
+      "max": 62,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "display_label": "BFS\n(Shortest Path)"
+    },
+    {
+      "name": "dqn_spatial_v1",
+      "episodes": 200,
+      "mean": 97.36,
+      "std": 21.28,
+      "median": 104.5,
+      "min": 35,
+      "max": 124,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "starvation": 173,
+        "collision": 27
+      },
+      "feature_mode": "spatial",
+      "checkpoint": "runs/dqn_spatial_v1/best_model.pth",
+      "starvation_diag": {
+        "count": 173,
+        "mean_score_at_starvation": 104.99,
+        "loop_stuck_count": 0,
+        "time_cutoff_count": 173
+      },
+      "display_label": "DQN After\n(19 Spatial)"
+    },
+    {
+      "name": "hamiltonian",
+      "episodes": 200,
+      "mean": 141,
+      "std": 0.0,
+      "median": 141.0,
+      "min": 141,
+      "max": 141,
+      "win_rate_pct": 100.0,
+      "reasons": {
+        "win": 200
+      },
+      "display_label": "Hamiltonian\n(Upper Bound)"
+    }
+  ]
+}

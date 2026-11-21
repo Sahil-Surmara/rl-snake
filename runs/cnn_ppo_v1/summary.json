@@ -1,0 +1,52 @@
+{
+  "run_name": "cnn_ppo_v1",
+  "device": "mps",
+  "params": 320036,
+  "hyperparameters": {
+    "name": "cnn_ppo_v1",
+    "grid_size": 12,
+    "num_envs": 32,
+    "rollout_steps": 128,
+    "total_steps": 2500000,
+    "hidden_dim": 256,
+    "lr": 0.0003,
+    "lr_min": 5e-05,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ppo_epochs": 4,
+    "minibatch_size": 512,
+    "clip_coef": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.015,
+    "max_grad_norm": 0.5,
+    "step_penalty": -0.002,
+    "starvation_mult": 6,
+    "starvation_min": 160,
+    "eval_every": 40,
+    "log_every": 15,
+    "device": "auto",
+    "seed": 0
+  },
+  "total_steps": 2498560,
+  "total_episodes": 5299,
+  "avg_steps_per_sec": 3769.6,
+  "profiling": {
+    "rollout_sec": 157.47,
+    "ppo_update_sec": 464.31,
+    "eval_sec": 36.77,
+    "total_sec": 662.82
+  },
+  "best_step": 2129920,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 67.62,
+    "std_score": 26.871854525815028,
+    "median_score": 70.5,
+    "min_score": 10,
+    "max_score": 136,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "collision": 100
+    }
+  }
+}

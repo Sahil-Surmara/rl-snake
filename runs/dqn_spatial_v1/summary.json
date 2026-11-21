@@ -1,0 +1,54 @@
+{
+  "run_name": "dqn_spatial_v1",
+  "hyperparameters": {
+    "name": "dqn_spatial_v1",
+    "feature_mode": "spatial",
+    "episodes": 4000,
+    "grid_size": 12,
+    "hidden_dim": 128,
+    "lr": 0.001,
+    "lr_min": 0.0001,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "buffer_capacity": 50000,
+    "min_buffer_size": 1000,
+    "target_update_freq": 500,
+    "train_freq": 4,
+    "grad_clip": 10.0,
+    "eps_start": 1.0,
+    "eps_end": 0.01,
+    "eps_decay_episodes": 0,
+    "eval_every": 250,
+    "log_every": 100,
+    "device": "cpu",
+    "seed": 0
+  },
+  "total_env_steps": 1195477,
+  "total_gradient_updates": 298620,
+  "avg_env_steps_per_sec": 3121.5,
+  "profiling": {
+    "env_step_sec": 102.65,
+    "env_step_us_per_step": 85.86,
+    "action_select_sec": 15.16,
+    "dqn_update_sec": 97.62,
+    "dqn_update_us_per_update": 326.91,
+    "eval_sec": 154.06,
+    "total_sec": 382.98
+  },
+  "best_episode": 4000,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 96.59,
+    "std_score": 21.524754365730878,
+    "median_score": 103.0,
+    "min_score": 41,
+    "max_score": 124,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "starvation": 85,
+      "collision": 15
+    },
+    "dormant_h1_pct": 0.0,
+    "dormant_h2_pct": 7.03
+  }
+}

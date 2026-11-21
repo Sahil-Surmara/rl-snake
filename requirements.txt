@@ -1,0 +1,6 @@
+torch
+numpy
+pygame-ce
+matplotlib
+pillow
+pytest

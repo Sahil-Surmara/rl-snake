@@ -1,0 +1,58 @@
+{
+  "run_name": "cnn_ppo_v2_2",
+  "device": "mps",
+  "params": 629812,
+  "stage1_collection": {
+    "teacher_ckpt": "runs/dueling_maze_v1/best_model.pth",
+    "episodes_played": 274,
+    "frame_stride": 4,
+    "teacher_mean_score": 95.97,
+    "kept_samples": 160000,
+    "dropped_samples": 48466,
+    "collect_sec": 51.1
+  },
+  "stage1_bc": {
+    "bc_epochs": 10,
+    "bc_best_epoch": 9,
+    "bc_val_acc_pct": 83.09,
+    "bc_val_ce_loss": 0.3718,
+    "bc_label_smoothing": 0.08,
+    "bc_mirror_aug": true,
+    "bc_train_sec": 70.96
+  },
+  "stage1_val": {
+    "episodes": 100,
+    "mean_score": 31.92,
+    "std_score": 11.657294937185267,
+    "median_score": 34.0,
+    "min_score": 8,
+    "max_score": 51,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "collision": 100
+    }
+  },
+  "stage2_steps": 2998272,
+  "stage2_episodes": 4727,
+  "stage2_steps_per_sec": 3682.1,
+  "profiling": {
+    "stage1_total_sec": 122.06,
+    "stage2_rollout_sec": 195.72,
+    "stage2_ppo_gpu_sec": 563.52,
+    "stage2_eval_sec": 51.13,
+    "overall_sec": 938.01
+  },
+  "best_step": 2949120,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 78.41,
+    "std_score": 26.805357145861194,
+    "median_score": 75.5,
+    "min_score": 18,
+    "max_score": 129,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "collision": 100
+    }
+  }
+}

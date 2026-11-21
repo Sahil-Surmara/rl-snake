@@ -1,0 +1,58 @@
+{
+  "run_name": "hybrid_ppo_v1",
+  "device": "mps",
+  "params": 474224,
+  "hyperparameters": {
+    "name": "hybrid_ppo_v1",
+    "grid_size": 12,
+    "num_envs": 32,
+    "rollout_steps": 128,
+    "total_steps": 2000000,
+    "conv_channels": 32,
+    "bottleneck_channels": 12,
+    "vision_embed_dim": 192,
+    "vec_embed_dim": 128,
+    "fusion_dim": 256,
+    "lr": 0.0003,
+    "lr_min": 4e-05,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ppo_epochs": 4,
+    "minibatch_size": 512,
+    "clip_coef": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.012,
+    "max_grad_norm": 0.5,
+    "step_penalty": -0.002,
+    "starvation_mult": 6,
+    "starvation_min": 160,
+    "eval_every": 40,
+    "log_every": 15,
+    "device": "auto",
+    "seed": 0
+  },
+  "total_steps": 1998848,
+  "total_episodes": 1604,
+  "avg_steps_per_sec": 2260.9,
+  "profiling": {
+    "rollout_sec": 276.66,
+    "ppo_gpu_sec": 389.34,
+    "eval_sec": 201.02,
+    "total_sec": 884.09
+  },
+  "best_step": 1802240,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 123.9,
+    "std_score": 30.43871139708696,
+    "median_score": 140.0,
+    "min_score": 34,
+    "max_score": 141,
+    "win_rate_pct": 49.0,
+    "reasons": {
+      "collision": 21,
+      "win": 49,
+      "starvation": 30
+    }
+  }
+}

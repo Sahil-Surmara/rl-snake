@@ -1,0 +1,173 @@
+{
+  "test_seeds": "1000..1199 (200 games)",
+  "starvation_rule": "6x free_cells, min 160",
+  "elapsed_sec": 110.4,
+  "results": [
+    {
+      "name": "random",
+      "display_label": "Random",
+      "episodes": 200,
+      "mean": 0.2,
+      "std": 0.45,
+      "median": 0.0,
+      "min": 0,
+      "max": 2,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      }
+    },
+    {
+      "name": "greedy_safe",
+      "display_label": "Greedy\nSafe",
+      "episodes": 200,
+      "mean": 19.57,
+      "std": 6.74,
+      "median": 18.0,
+      "min": 6,
+      "max": 40,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      }
+    },
+    {
+      "name": "M1_dqn_10feat",
+      "display_label": "M1: Basic\nDQN (10)",
+      "episodes": 200,
+      "mean": 26.92,
+      "std": 7.19,
+      "median": 27.0,
+      "min": 10,
+      "max": 46,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "checkpoint": "runs/dqn_10feat_v1/best_model.pth"
+    },
+    {
+      "name": "bfs",
+      "display_label": "BFS\nBaseline",
+      "episodes": 200,
+      "mean": 38.88,
+      "std": 10.93,
+      "median": 40.0,
+      "min": 8,
+      "max": 62,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      }
+    },
+    {
+      "name": "M4_v1_cnn_scratch",
+      "display_label": "M4 v1:\nScratch CNN",
+      "episodes": 200,
+      "mean": 59.88,
+      "std": 32.43,
+      "median": 57.0,
+      "min": 10,
+      "max": 141,
+      "win_rate_pct": 1.0,
+      "reasons": {
+        "collision": 198,
+        "win": 2
+      },
+      "checkpoint": "runs/cnn_ppo_v1/best_model.pth"
+    },
+    {
+      "name": "M4_v2_cnn_overfit",
+      "display_label": "M4 v2:\nBC Overfit",
+      "episodes": 200,
+      "mean": 65.63,
+      "std": 25.4,
+      "median": 66.0,
+      "min": 14,
+      "max": 118,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "checkpoint": "runs/cnn_ppo_v2/best_model.pth"
+    },
+    {
+      "name": "M4_v2_2_cnn_fixed",
+      "display_label": "M4 v2.2:\nBC Fixed",
+      "episodes": 200,
+      "mean": 70.86,
+      "std": 28.3,
+      "median": 72.0,
+      "min": 12,
+      "max": 128,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "collision": 200
+      },
+      "checkpoint": "runs/cnn_ppo_v2_2/best_model.pth"
+    },
+    {
+      "name": "M2_dqn_spatial",
+      "display_label": "M2: Spatial\nDQN (19)",
+      "episodes": 200,
+      "mean": 103.43,
+      "std": 22.57,
+      "median": 110.0,
+      "min": 31,
+      "max": 133,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "starvation": 175,
+        "collision": 25
+      },
+      "checkpoint": "runs/dqn_spatial_v1/best_model.pth"
+    },
+    {
+      "name": "M3_dueling_maze",
+      "display_label": "M3: Dueling\nMaze (25)",
+      "episodes": 200,
+      "mean": 97.69,
+      "std": 23.69,
+      "median": 107.0,
+      "min": 29,
+      "max": 132,
+      "win_rate_pct": 0.0,
+      "reasons": {
+        "starvation": 171,
+        "collision": 29
+      },
+      "checkpoint": "runs/dueling_maze_v1/best_model.pth"
+    },
+    {
+      "name": "M5_hybrid_ppo",
+      "display_label": "M5: Hybrid\nVision+Maze",
+      "episodes": 200,
+      "mean": 120.69,
+      "std": 33.41,
+      "median": 141.0,
+      "min": 32,
+      "max": 141,
+      "win_rate_pct": 56.5,
+      "reasons": {
+        "collision": 54,
+        "win": 113,
+        "starvation": 33
+      },
+      "checkpoint": "runs/hybrid_ppo_v1/best_model.pth"
+    },
+    {
+      "name": "hamiltonian",
+      "display_label": "Hamiltonian\n(Upper Bnd)",
+      "episodes": 200,
+      "mean": 141,
+      "std": 0.0,
+      "median": 141.0,
+      "min": 141,
+      "max": 141,
+      "win_rate_pct": 100.0,
+      "reasons": {
+        "win": 200
+      }
+    }
+  ]
+}

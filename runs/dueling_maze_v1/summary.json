@@ -1,0 +1,59 @@
+{
+  "run_name": "dueling_maze_v1",
+  "hyperparameters": {
+    "name": "dueling_maze_v1",
+    "arch": "dueling",
+    "feature_mode": "maze",
+    "episodes": 4000,
+    "grid_size": 12,
+    "hidden_dim": 192,
+    "lr": 0.001,
+    "lr_min": 0.0001,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "buffer_capacity": 50000,
+    "min_buffer_size": 1000,
+    "target_update_freq": 500,
+    "train_freq": 4,
+    "grad_clip": 10.0,
+    "step_penalty": -0.003,
+    "starvation_mult": 6,
+    "starvation_min": 160,
+    "eps_start": 1.0,
+    "eps_end": 0.01,
+    "eps_decay_episodes": 0,
+    "eval_every": 250,
+    "log_every": 100,
+    "device": "cpu",
+    "seed": 0
+  },
+  "total_env_steps": 1141961,
+  "total_gradient_updates": 115738,
+  "total_elapsed_sec": 476.77,
+  "avg_env_steps_per_sec": 2395.2,
+  "profiling": {
+    "env_step_sec": 100.3,
+    "env_step_us_per_step": 87.83,
+    "action_select_sec": 26.12,
+    "dqn_update_sec": 129.48,
+    "dqn_update_us_per_update": 1118.76,
+    "eval_sec": 202.41,
+    "total_sec": 476.77
+  },
+  "best_episode": 2500,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 100.8,
+    "std_score": 24.70267641819854,
+    "median_score": 109.5,
+    "min_score": 28,
+    "max_score": 130,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "starvation": 87,
+      "collision": 13
+    },
+    "dormant_h1_pct": 0.52,
+    "dormant_h2_pct": 4.17
+  }
+}

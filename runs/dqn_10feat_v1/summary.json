@@ -1,0 +1,43 @@
+{
+  "run_name": "dqn_10feat_v1",
+  "hyperparameters": {
+    "name": "dqn_10feat_v1",
+    "episodes": 3000,
+    "grid_size": 12,
+    "hidden_dim": 128,
+    "lr": 0.001,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "buffer_capacity": 50000,
+    "min_buffer_size": 1000,
+    "target_update_freq": 500,
+    "train_freq": 4,
+    "grad_clip": 10.0,
+    "eps_start": 1.0,
+    "eps_end": 0.01,
+    "eps_decay_episodes": 0,
+    "eval_every": 250,
+    "log_every": 100,
+    "device": "cpu",
+    "seed": 0
+  },
+  "total_env_steps": 431943,
+  "total_gradient_updates": 52559,
+  "total_elapsed_sec": 46.06,
+  "avg_env_steps_per_sec": 9378.0,
+  "best_episode": 2000,
+  "best_validation": {
+    "episodes": 100,
+    "mean_score": 27.26,
+    "std_score": 7.918294888383101,
+    "median_score": 28.0,
+    "min_score": 7,
+    "max_score": 47,
+    "win_rate_pct": 0.0,
+    "reasons": {
+      "collision": 100
+    },
+    "dormant_h1_pct": 0.78,
+    "dormant_h2_pct": 25.78
+  }
+}
